@@ -49,7 +49,7 @@ Mission  : Turn real-world problems into software.
 
 <div align="center">
 
-`FLUTTER` · `DART` · `JAVASCRIPT` · `PHP` · `LARAVEL` · `PYTHON` · `JAVA` · `MYSQL` . `LARM STACK` . `MERN STACK`
+`FLUTTER` · `DART` · `JAVASCRIPT` · `PHP` · `LARAVEL` · `PYTHON` · `JAVA` · `HTML` · `CSS` · `BOOTSTRAP` · `MYSQL` · `SQLITE` · `FIREBASE` · `SUPABASE` · `MERN STACK` · `LARM STACK`
 
 </div>
 
