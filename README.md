@@ -75,15 +75,17 @@ Explore the abandoned Diplomat Hotel in Baguio City, Philippines. Solve puzzles,
 
 ---
 
+
 ### `> ls featured_projects/`
 
 | Project | Focus |
 | :--- | :--- |
-| **[Diplomat Hotel](https://daniel-prudenciado.itch.io/diplomat-hotel)** | Unity indie survival horror game |
-| **[Buhay Estudyante](https://github.com/nyel-101/buhay-estudyante)** | Flutter student utility app |
-| **[Excelerate Support](https://github.com/nyel-101/Excelerate-Internship-Support-App)** | Mobile internship support app |
+| **[Diplomat Hotel](https://daniel-prudenciado.itch.io/diplomat-hotel)** | Unity 3D indie psychological survival horror game |
+| **[Buhay Estudyante](https://github.com/nyel-101/buhay-estudyante)** | Flutter student utility application |
+| **[Excelerate Support](https://github.com/nyel-101/Excelerate-Internship-Support-App)** | Mobile internship support application |
 | **[Hotel Management](https://github.com/nyel-101/Dan-Daniel-Hotel-Management-System)** | Laravel hotel management system |
-| **CFFLOWS** | ESP32 flood monitoring prototype |
+
+
 
 ---
 
