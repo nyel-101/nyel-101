@@ -1,0 +1,32 @@
+name: Profile metrics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'
+
+permissions:
+  contents: write
+
+# Share a lock so both jobs can safely publish on the default branch.
+concurrency:
+  group: profile-images
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - name: Render public GitHub data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/metrics.py
+      - name: Check local README images
+        run: python3 .github/scripts/validate.py
+      - name: Publish validated cards
+        run: bash .github/scripts/publish.sh dist/stats.svg dist/languages.svg dist/activity.svg

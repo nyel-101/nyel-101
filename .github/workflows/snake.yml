@@ -1,0 +1,36 @@
+name: Contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 1 * * *'
+
+permissions:
+  contents: write
+
+# Share a lock so both jobs can safely publish on the default branch.
+concurrency:
+  group: profile-images
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - name: Generate the contribution grid
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ffffff&color_dots=#191919,#363636,#5b5b5b,#888888,#bcbcbc&color_dot_border=#292929
+      - name: Add a dark background and validate
+        run: python3 .github/scripts/frame_snake.py
+      - name: Check local README images
+        run: python3 .github/scripts/validate.py
+      - name: Publish the snake
+        run: bash .github/scripts/publish.sh dist/github-contribution-grid-snake-dark.svg
