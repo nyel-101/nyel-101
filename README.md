@@ -1,117 +1,105 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero-banner.svg" width="100%" alt="Daniel Prudenciado — Software Developer / Indie Horror Game Developer · Founder of CoreArch" />
+  <img src="assets/identity.svg" width="100%" alt="Build useful systems. Create unforgettable games." />
+</p>
 
-<img width="100%" alt="Animated developer banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:222222,100:000000&height=220&section=header&text=DANIEL%20PRUDENCIADO&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20INDIE%20HORROR%20GAME%20DEV&descAlignY=60&descSize=15&animation=fadeIn" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nyel-101&amp;style=flat-square&amp;color=222222&amp;label=PROFILE+VIEWS" height="24" alt="Profile views for nyel-101" />
+  <img src="assets/badge-unity.svg" height="24" alt="Unity" />
+  <img src="assets/badge-status.svg" height="24" alt="Status — Building" />
+  <img src="assets/badge-location.svg" height="24" alt="Tacloban City, Philippines" />
+</p>
 
-<img alt="Typing developer identity" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2200&pause=800&color=FFFFFF&center=true&vCenter=true&width=760&height=55&lines=%3E+BUILDING+SOFTWARE+THAT+MATTERS_;%3E+CREATING+WORLDS+THAT+HAUNT_;%3E+MOBILE+%2F+WEB+%2F+IOT+%2F+GAME+DEV_;%3E+FOUNDER+OF+COREARCH_" />
+<img src="assets/divider.svg" width="100%" alt="" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=nyel-101&style=flat-square&color=555555&label=PROFILE+VIEWS)
-![Unity](https://img.shields.io/badge/UNITY-GAME%20DEVELOPMENT-111111?style=flat-square&logo=unity&logoColor=white)
-![Status](https://img.shields.io/badge/STATUS-BUILDING-111111?style=flat-square&logo=github&logoColor=white)
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/whoami-terminal-mobile.svg" />
+    <img src="assets/whoami-terminal.svg" width="100%" alt="Daniel Prudenciado · Software Developer / Indie Horror Game Developer · CoreArch — Founder · Tacloban City, Philippines · Mobile · Web · Unity · IoT · Cybersecurity · Build useful systems. Create unforgettable games." />
+  </picture>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://prudenciado.site"><img src="assets/link-portfolio.svg" width="149" alt="Portfolio" /></a>
+  <a href="https://core-architecture.site"><img src="assets/link-corearch.svg" width="141" alt="CoreArch" /></a>
+  <a href="https://www.linkedin.com/in/daniel-prudenciado-4225543a5/"><img src="assets/link-linkedin.svg" width="141" alt="LinkedIn" /></a>
+</p>
 
----
+<img src="assets/divider-horror.svg" width="100%" alt="" />
 
-### `> whoami`
+<p align="center">
+  <a href="https://daniel-prudenciado.itch.io/diplomat-hotel"><img src="assets/diplomat-hotel-banner.svg" width="100%" alt="DIPLOMAT HOTEL v1.1 — The walls remember. Will you make it out?" /></a>
+</p>
 
-```text
-NAME       Daniel Prudenciado
-ROLE       Software Developer / Indie Horror Game Developer
-STUDIO     CoreArch — Founder
-LOCATION   Tacloban City, Philippines
-FOCUS      Mobile · Web · Unity · IoT · Cybersecurity
-MISSION    Build useful systems. Create unforgettable games.
-```
+<p align="center">
+  <strong>DIPLOMAT HOTEL v1.1</strong><br />
+  <em>3D Psychological &amp; Survival Horror · Unity · Windows 64-bit</em>
+</p>
 
-<div align="center">
+<p align="center">
+  Explore the abandoned Diplomat Hotel in Baguio City, Philippines. Solve puzzles, survive encounters, hide from haunting entities, and find your way out.
+</p>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://prudenciado.site)
-[![CoreArch](https://img.shields.io/badge/COREARCH-222222?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://core-architecture.site)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/daniel-prudenciado-4225543a5/)
+<p align="center">
+  <strong>Independent game development · 2024–2026 · Free to play</strong>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://daniel-prudenciado.itch.io/diplomat-hotel"><img src="assets/link-play.svg" width="326" alt="Play Diplomat Hotel for free on itch.io" /></a>
+</p>
 
----
+<img src="assets/divider-horror.svg" width="100%" alt="" />
 
-### `> featured_game --launch`
+<p align="center">
+  <img src="assets/modules.svg" width="100%" alt="&gt; load_modules --all" />
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/tech-stack-mobile.svg" />
+    <img src="assets/tech-stack.svg" width="100%" alt="Mobile — Flutter, Dart. Web &amp; Data — Laravel, PHP, JavaScript, Firebase, MySQL. Game Dev — Unity, C#. IoT — ESP32, Arduino." />
+  </picture>
+</p>
 
-<div align="center">
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<img alt="Animated Diplomat Hotel title" src="https://readme-typing-svg.demolab.com?font=Special+Elite&weight=700&size=34&duration=1700&pause=1500&color=FFFFFF&center=true&vCenter=true&width=760&height=65&lines=DIPLOMAT+HOTEL;THE+WALLS+REMEMBER.;WILL+YOU+MAKE+IT+OUT%3F" />
+<p align="center">
+  <img src="assets/projects.svg" width="100%" alt="&gt; ls featured_projects/" />
+</p>
 
-**DIPLOMAT HOTEL v1.1**
+<p align="center">
+  <a href="https://daniel-prudenciado.itch.io/diplomat-hotel"><img src="assets/card-diplomat-hotel.svg" width="380" alt="Diplomat Hotel — Unity 3D indie psychological survival horror game" /></a>
+  <a href="https://github.com/nyel-101/buhay-estudyante"><img src="assets/card-buhay-estudyante.svg" width="380" alt="Buhay Estudyante — Flutter student utility application" /></a><br />
+  <a href="https://github.com/nyel-101/Excelerate-Internship-Support-App"><img src="assets/card-excelerate.svg" width="380" alt="Excelerate Support — Mobile internship support application" /></a>
+  <a href="https://github.com/nyel-101/Dan-Daniel-Hotel-Management-System"><img src="assets/card-hotel-mgmt.svg" width="380" alt="Hotel Management — Laravel hotel management system" /></a>
+</p>
 
-*3D Psychological & Survival Horror · Unity · Windows 64-bit*
+<img src="assets/divider.svg" width="100%" alt="" />
 
-Explore the abandoned Diplomat Hotel in Baguio City, Philippines. Solve puzzles, survive encounters, hide from haunting entities, and find your way out.
+<p align="center">
+  <img src="assets/telemetry.svg" width="100%" alt="&gt; github --telemetry" />
+</p>
 
-**Independent game development · 2024–2026 · Free to play**
+<p align="center">
+  <a href="https://github.com/nyel-101?tab=overview"><img src="dist/stats.svg" width="380" alt="GitHub contributions, public non-fork repository count, current streak and longest streak in the last 365 days" /></a>
+  <a href="https://github.com/nyel-101?tab=repositories"><img src="dist/languages.svg" width="380" alt="Top languages by number of public non-fork repositories" /></a>
+</p>
 
-[![PLAY THE GAME](https://img.shields.io/badge/PLAY%20DIPLOMAT%20HOTEL-FREE%20DOWNLOAD-FFFFFF?style=for-the-badge&logo=itchdotio&logoColor=000000&labelColor=222222)](https://daniel-prudenciado.itch.io/diplomat-hotel)
+<p align="center">
+  <a href="https://github.com/nyel-101?tab=overview"><img src="dist/activity.svg" width="100%" alt="Animated GitHub activity graph — contributions per week for the last 26 weeks" /></a>
+  <a href="https://github.com/nyel-101?tab=overview"><img src="dist/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake for nyel-101" /></a>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/nyel-101?tab=repositories"><img src="assets/link-repos.svg" width="243" alt="EXPLORE REPOSITORIES" /></a>
+  <a href="https://github.com/nyel-101?tab=overview"><img src="assets/link-contributions.svg" width="227" alt="VIEW CONTRIBUTIONS" /></a>
+</p>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-### `> load_modules --all`
+<p align="center">
+  <img src="assets/footer-banner.svg" width="100%" alt="BUILD THE SYSTEM. WRITE THE STORY. MAKE THEM REMEMBER." />
+</p>
 
-<div align="center">
-
-<img alt="Animated stack" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=1100&pause=700&color=FFFFFF&center=true&vCenter=true&width=780&height=48&lines=%5B01%5D+MOBILE+DEVELOPMENT+%2F%2F+FLUTTER+%2B+DART;%5B02%5D+WEB+SYSTEMS+%2F%2F+LARAVEL+%2B+PHP;%5B03%5D+HORROR+GAME+DEV+%2F%2F+UNITY+%2B+C%23;%5B04%5D+HARDWARE+%2F%2F+ESP32+%2B+ARDUINO;%5B05%5D+SECURITY+%2F%2F+CYBERSECURITY+%2B+CTF" />
-
-![Flutter](https://img.shields.io/badge/Flutter-111111?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-333333?style=for-the-badge&logo=dart&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-111111?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-333333?style=for-the-badge&logo=php&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-111111?style=for-the-badge&logo=unity&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-333333?style=for-the-badge&logo=sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-333333?style=for-the-badge&logo=firebase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-333333?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-111111?style=for-the-badge&logo=arduino&logoColor=white)
-
-</div>
-
----
-
-
-### `> ls featured_projects/`
-
-| Project | Focus |
-| :--- | :--- |
-| **[Diplomat Hotel](https://daniel-prudenciado.itch.io/diplomat-hotel)** | Unity 3D indie psychological survival horror game |
-| **[Buhay Estudyante](https://github.com/nyel-101/buhay-estudyante)** | Flutter student utility application |
-| **[Excelerate Support](https://github.com/nyel-101/Excelerate-Internship-Support-App)** | Mobile internship support application |
-| **[Hotel Management](https://github.com/nyel-101/Dan-Daniel-Hotel-Management-System)** | Laravel hotel management system |
-
-
-
----
-
-### `> github --telemetry`
-
-<div align="center">
-
-<a href="https://github.com/nyel-101?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-FFFFFF?style=for-the-badge&labelColor=111111&logo=github&logoColor=FFFFFF" /></a>
-<a href="https://github.com/nyel-101?tab=overview"><img alt="GitHub Contributions" src="https://img.shields.io/badge/VIEW-CONTRIBUTIONS-FFFFFF?style=for-the-badge&labelColor=111111&logo=github&logoColor=FFFFFF" /></a>
-
-<img alt="Animated GitHub telemetry" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=1500&pause=1400&color=FFFFFF&center=true&vCenter=true&width=760&height=55&lines=%3E+GITHUB+%2F%2F+NYEL-101;%3E+PROJECTS+%2F%2F+MOBILE+%2B+WEB+%2B+GAME+DEV;%3E+CONTRIBUTIONS+%2F%2F+VIEW+ON+GITHUB" />
-
-**[VIEW MY GITHUB ACTIVITY](https://github.com/nyel-101?tab=overview)**
-
-<sub>Contribution history and language insights are available directly on GitHub. No third-party statistics images required.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-<img alt="Animated closing message" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2000&pause=1300&color=FFFFFF&center=true&vCenter=true&width=760&height=52&lines=BUILD+THE+SYSTEM.;WRITE+THE+STORY.;MAKE+THEM+REMEMBER." />
-
-**[PORTFOLIO](https://prudenciado.site) · [COREARCH](https://core-architecture.site) · [DIPLOMAT HOTEL](https://daniel-prudenciado.itch.io/diplomat-hotel)**
-
-<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:222222,100:000000&height=110&section=footer" />
-
-</div>
+<p align="center">
+  <a href="https://prudenciado.site"><strong>PORTFOLIO</strong></a> ·
+  <a href="https://core-architecture.site"><strong>COREARCH</strong></a> ·
+  <a href="https://daniel-prudenciado.itch.io/diplomat-hotel"><strong>DIPLOMAT HOTEL</strong></a>
+</p>
