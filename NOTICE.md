@@ -10,6 +10,10 @@ The eclipse, wireframe terrain, hotel hallway, project illustrations and footer 
 - The local typing bars use a modified version of the animated path template in [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg). They work without a font download or a remote SVG endpoint.
 - The contribution snake uses [Platane/snk](https://github.com/Platane/snk). Metrics use public GitHub repository metadata and the contribution calendar. [Komarev](https://github.com/antonkomarev/github-profile-views-counter) serves the profile views badge.
 
+## Image delivery
+
+[jsDelivr](https://www.jsdelivr.com/) serves the SVGs from this repository to reduce intermittent raw image errors. Its cache can delay updates. For a local preview or to switch back to relative GitHub paths, remove the prefix `https://cdn.jsdelivr.net/gh/nyel-101/nyel-101@main/` from the image URLs in the README. The validator accepts both forms.
+
 ## Devicon
 
 The MIT License (MIT)
