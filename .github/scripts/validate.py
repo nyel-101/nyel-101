@@ -33,6 +33,10 @@ class Readme(HTMLParser):
         if tag == "img":
             require("alt" in attr, "Missing alternative text")
         src = attr["src" if tag == "img" else "srcset"]
+        # jsDelivr mirrors these exact files from the published main branch.
+        prefix = "https://cdn.jsdelivr.net/gh/nyel-101/nyel-101@main/"
+        if src.startswith(prefix):
+            src = src[len(prefix):]
         url = urlsplit(src)
         if url.netloc:
             query = parse_qs(url.query)
