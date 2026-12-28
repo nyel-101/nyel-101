@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prudenciado.site"><img src="https://cdn.jsdelivr.net/gh/nyel-101/nyel-101@main/assets/link-portfolio.svg" width="149" alt="Portfolio" /></a>
+  <a href="https://danielprudenciado.com/"><img src="https://cdn.jsdelivr.net/gh/nyel-101/nyel-101@main/assets/link-portfolio.svg" width="149" alt="Portfolio" /></a>
   <a href="https://core-architecture.site"><img src="https://cdn.jsdelivr.net/gh/nyel-101/nyel-101@main/assets/link-corearch.svg" width="141" alt="CoreArch" /></a>
   <a href="https://www.linkedin.com/in/daniel-prudenciado-4225543a5/"><img src="https://cdn.jsdelivr.net/gh/nyel-101/nyel-101@main/assets/link-linkedin.svg" width="141" alt="LinkedIn" /></a>
 </p>
