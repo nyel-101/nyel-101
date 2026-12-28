@@ -99,7 +99,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prudenciado.site"><strong>PORTFOLIO</strong></a> ·
+  <a href="[https://prudenciado.site](https://danielprudenciado.com)"><strong>PORTFOLIO</strong></a> ·
   <a href="https://core-architecture.site"><strong>COREARCH</strong></a> ·
   <a href="https://daniel-prudenciado.itch.io/diplomat-hotel"><strong>DIPLOMAT HOTEL</strong></a>
 </p>
